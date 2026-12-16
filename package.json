@@ -4,6 +4,7 @@
   "description": "Browser extension to manage tabs",
   "main": "background.js",
   "scripts": {
+    "dev": "npm run build",
     "build": "node scripts/build-extension.js"
   }
 }

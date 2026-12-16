@@ -1,91 +1,44 @@
-# TabNap 😴
-
-**Automatically clean and organize messy tabs with Chrome native Tab Groups.**
-
-TabNap is a powerful yet lightweight Chrome extension designed to declutter your browsing experience. It intelligently puts inactive tabs to "sleep" to save memory and organizes them using native Chrome Tab Groups, keeping your browser fast and your mind focused.
-
+---
+schema: pandago-project-v2
+status: active
+last_verified: 2026-07-30
+verification_scope: structure-and-source-scan
 ---
 
-## Key Features ✨
+# TabNap
 
-- **🚀 Auto-Nap (Discarding):** Automatically put idle tabs to sleep after a customizable period to free up system memory.
-- **📁 Smart Grouping:** Automatically moves sleeping tabs into a dedicated, collapsed "Nap" group to keep your tab bar tidy.
-- **⏰ Live Countdowns:** See exactly how much time is left before a tab naps or closes directly in the popup.
-- **🛡️ Intelligent Protection:**
-  - **Audio Protection:** Never sleep tabs that are currently playing music or video.
-  - **Pinned Tabs:** Your pinned tabs are always safe and never touched.
-  - **Active Tabs Protection:** Keep a specific number of your most recently used tabs active.
-- **📝 Flexible Whitelist:** Easily exclude specific domains or keywords from being napped or closed.
-- **♻️ Auto-Close:** Optionally close tabs that have been inactive for an extended period.
-- **🎨 Native Integration:** Built on top of Chrome's native Tab Groups for a seamless and stable experience.
+## 产品概述
 
----
+- 一句话定位：自动休眠与整理标签页的 Chrome 扩展，用原生 Tab Groups + discard API 让闲置标签「打盹」省内存。
+- 详细介绍：TabNap 让闲置标签自动「睡觉」以释放内存，并通过 Chrome 原生 Tab Groups 把休眠标签整理进折叠的「Nap」组。`background.js` 负责定时器、分组与标签管理，`popup.js` 提供控制面板与实时倒计时，`content.js` 处理页面侧交互，`i18n.js` 提供英文/中文国际化。隐私优先——不收集任何数据，全部本地处理，开源透明。
 
-## How it Works 🛠️
+- 标签：`标签管理` `省内存` `Chrome插件`
+- 目标人群：重度多标签页用户、内存吃紧的 Chrome 用户
+- 产品类型：Chrome 插件
+- 技术栈：`Chrome Manifest V3` `原生 JavaScript` `scripts/build-extension.js`
+- 价格：免费
 
-TabNap uses the official Chrome `discard` API, which suspends tabs without removing them from your tab bar. This means you get the memory savings of closing a tab, but it stays right where it is, ready to be "woken up" with a single click.
+## 功能
 
-Combined with **Chrome Tab Groups**, TabNap transforms a messy row of 50+ tabs into a clean, organized workspace.
+- Auto-Nap：闲置标签达到设定时长后自动休眠释放内存（已完成）
+- 智能分组：把休眠标签自动移入折叠的「Nap」组，保持标签栏整洁（已完成）
+- 实时倒计时：popup 中显示每个标签距休眠/关闭的剩余时间（已完成）
+- 音频保护：正在播放音视频的标签不会被休眠（已完成）
+- 固定标签保护：Pinned 标签永不被处理（已完成）
+- 最近使用标签保护：保留指定数量的最近使用标签常驻活跃（已完成）
+- 白名单：按域名或关键词排除特定标签，不参与休眠/关闭（已完成）
+- 自动关闭长时间未用标签：可选地关闭长时间闲置的标签（已完成）
+- 原生 Tab Groups 集成：基于 Chrome 原生分组能力，稳定不丢失标签（已完成）
+- i18n：支持英文与中文界面（已完成）
 
----
+## 卖点
 
-## Installation 📦
+- 基于 Chrome 原生 discard + Tab Groups：稳定省内存且不丢失标签，刷新即唤醒。
+- 智能保护策略：音频播放、固定标签、最近使用标签多重保护，避免误伤。
+- 隐私优先：不收集任何数据，全部处理在本地完成。
+- 开源透明：代码公开，可自行审查与改进。
 
-### Development
+## 当前状态
 
-1. Run `npm install`.
-2. Build the extension with `npm run build`.
-3. Open Chrome and navigate to `chrome://extensions/`.
-4. Enable **Developer Mode**.
-5. Click **Load unpacked** and select the `dist/` folder.
-6. Re-run `npm run build` and reload the extension after changes.
-
-### Release build
-
-1. Run `npm run build`.
-2. Load the generated `dist/` folder in Chrome.
-
----
-
-## Privacy First 🔒
-
-- **No Data Collection:** TabNap does not track your browsing history or collect any personal data.
-- **Local Processing:** All settings and tab management happen locally on your device.
-- **Open Source:** Transparent code that respects your privacy.
-- [Read our full Privacy Policy here](https://bavoch.github.io/tab-nap/privacy.html).
-
----
-
-## Screenshots 📸
-
-<p align="center">
-  <img src="public/TabNap-Chrome 1.png" width="800" alt="TabNap Before & After">
-  <br>
-  <img src="public/TabNap-Chrome 2.png" width="800" alt="TabNap Features & Settings">
-</p>
-
----
-
-## Project Structure 📂
-
-- `background.js`: Core logic for timers, grouping, and tab management.
-- `popup.html/js`: Fast access to tab status and manual controls.
-- `manifest.json`: Extension configuration (Manifest V3).
-- `_locales/`: Internationalization support (English, Chinese).
-- `scripts/build-extension.js`: Copies the extension files into `dist/`.
-
----
-
-## Contributing 🤝
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Bavoch/tab-nap/issues).
-
----
-
-## License 📄
-
-This project is [MIT](LICENSE) licensed.
-
----
-
-<p align="center">Made with ❤️ for a faster, cleaner browsing experience.</p>
+- 当前阶段：active
+- 最近验证：2026-07-30，仅完成文档结构与工程文件扫描，产品功能未逐项验收。
