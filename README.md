@@ -7,6 +7,11 @@ verification_scope: structure-and-source-scan
 
 # TabNap
 
+> [!NOTE]
+> **本项目 100% 由 AI 开发。** 测试尚未覆盖所有使用场景，你可能会遇到 Bug 或兼容性问题。首次使用前，建议将重要标签页保存为书签。
+>
+> 如果你遇到问题，欢迎[提交 Issue](https://github.com/Bavoch/tab-nap/issues)，附上使用环境和复现步骤。
+
 ## 产品概述
 
 - 一句话定位：自动休眠与整理标签页的 Chrome 扩展，用原生 Tab Groups + discard API 让闲置标签「打盹」省内存。
