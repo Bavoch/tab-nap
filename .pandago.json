@@ -1,0 +1,16 @@
+{
+  "name": "TabNap",
+  "slogan": "自动休眠与整理标签页的 Chrome 扩展，用原生 Tab Groups + discard API 让闲置标签「打盹」省内存。",
+  "description": "TabNap 让闲置标签自动「睡觉」以释放内存，并通过 Chrome 原生 Tab Groups 把休眠标签整理进折叠的「Nap」组。`background.js` 负责定时器、分组与标签管理，`popup.js` 提供控制面板与实时倒计时，`content.js` 处理页面侧交互，`i18n.js` 提供英文/中文国际化。隐私优先——不收集任何数据，全部本地处理，开源透明。",
+  "contract": {
+    "schema": 2,
+    "type": {
+      "value": "chrome-extension",
+      "source": "inferred"
+    },
+    "icon": {
+      "path": "icons/icon128.png",
+      "source": "inferred"
+    }
+  }
+}
